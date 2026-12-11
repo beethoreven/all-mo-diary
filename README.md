@@ -59,6 +59,7 @@ App、網站、後端與 Google 登入要互相填對方的設定才能運作，
    | `ALL_MO_DIARY__FIRST_ADMIN_EMAIL` | 是 | 第一位管理員的 Google 帳號 |
    | `ALL_MO_DIARY__GITHUB_TOKEN` | 否 | 要從後台上傳字體時才需要：只對字體 repo 有寫入權限的 token |
    | `ALL_MO_DIARY__FONTS_REPO` | 否 | 同上：放字體檔 Release 的 repo（`擁有者/名稱`） |
+   | `ALL_MO_DIARY__APP_REPO` | 否 | 放 App 安裝檔 Release 的 repo（`擁有者/名稱`）。設了之後，每天的檢查會告訴 App 最新版本（那一版的 Release 要有 `all-mo-diary-<版本號>.apk`）；後端每小時最多查一次 GitHub。沒設就不提示新版本 |
 
    其他選填的上限與逾時，見 `router-backend/apps/all_mo_diary/config.py`。部署後 `curl https://<後端網址>/ready`，全心日記要是 `loaded: true`。
 4. **網站**：在 `all-mo-diary-web/js/config.js` 填後端網址（加上 `/all-mo-diary`）與第 1 步的用戶端 ID，照網站 README 部署到 GitHub Pages。用第一位管理員的帳號登入首頁，確認出現「管理後台」。
@@ -125,6 +126,7 @@ The app, website, backend and Google sign-in each need the others' settings, so 
    | `ALL_MO_DIARY__FIRST_ADMIN_EMAIL` | Yes | The first admin's Google account |
    | `ALL_MO_DIARY__GITHUB_TOKEN` | No | Needed only for font uploads from the console: a token with write access to the font repo only |
    | `ALL_MO_DIARY__FONTS_REPO` | No | Same: the repo whose Releases hold the font files (`owner/name`) |
+   | `ALL_MO_DIARY__APP_REPO` | No | The repo whose Releases hold the app's APK (`owner/name`). When set, the daily check tells the app the newest version (its Release must carry `all-mo-diary-<version>.apk`); the backend asks GitHub at most once an hour. Unset: no new-version notice |
 
    Other optional limits and timeouts are in `router-backend/apps/all_mo_diary/config.py`. After deploying, `curl https://<backend address>/ready` should show all-mo-diary as `loaded: true`.
 4. **Website**: in `all-mo-diary-web/js/config.js`, fill in the backend address (plus `/all-mo-diary`) and the client ID from step 1, then deploy to GitHub Pages as the website README describes. Sign in on the home page with the first admin's account and check that the console link appears.
