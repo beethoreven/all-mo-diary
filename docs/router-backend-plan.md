@@ -1,12 +1,12 @@
 # router-backend 評估與進度（2026-11-10 起）
 
-狀態：**日記已在 router-backend 上線；共用程式 `shared/` 已建好（2026-11-11），其他專案開始串接**。主掌者是本專案的 session `local_c53463eb-860b-4a84-84b4-3b1e7c827ae9`；改程式的規則在 `router-backend/CLAUDE.md`，加入步驟在 `router-backend/README.md`。
+狀態：**日記已在 router-backend 上線；共用程式 `shared/` 已建好（2026-11-11），其他專案開始串接**。主掌者是本專案；改程式的規則在 `router-backend/CLAUDE.md`，加入步驟在 `router-backend/README.md`。
 
 ## 目標
 把只有使用者自己和太太在用的專案 backend 合併成**一個 Render 服務**，避免免費服務數量與 750 小時額度不夠用。代價是一起掛，使用者接受。
 
 ## 和 boo-king-king 的差別
-boo-king-king（`local_a0fef359-fdf5-40a1-a007-129841f86d2f` 回覆、`boo-king-king-backend/tenancy.py`）是「同一份程式、多家店」：網址前綴 `/v/<店家>` → ContextVar → 那家店自己的 Neon DB；記憶體狀態一律走 `PerTenant`，有 AST 掃描測試把關。
+boo-king-king（`boo-king-king-backend/tenancy.py`）是「同一份程式、多家店」：網址前綴 `/v/<店家>` → ContextVar → 那家店自己的 Neon DB；記憶體狀態一律走 `PerTenant`，有 AST 掃描測試把關。
 這裡是「好幾份不同的程式、同一個行程」：每個 app 本來就有自己的模組狀態與 DB，**不需要 tenant_id 欄位，也大多用不到 PerTenant**。
 
 ## 架構
@@ -34,15 +34,15 @@ router-backend/
 11. fireless-war 刻意不保留登入（全域 CLAUDE.md 的例外），合併後保持它自己的行為。
 
 ## 專案清單（使用者 2026-11-10 決定）
-| 專案 | 決定 | 聯絡 session |
-|---|---|---|
-| all-mo-diary | 第一個，一開始就在 router-backend | 本專案 |
-| mama-fufood | 搬 | `local_192a6da1-a514-4ddd-8cfa-55097a52497b` |
-| mama-stocker | 搬（順便升版、拿掉 import 時的執行緒） | `local_d52787ce-6eb5-4b1e-ba9d-6ec057a15cb9` |
-| fireless-war | 可以搬（負載極小，原本沒打算搬） | `local_3f9a0d6e-45f6-4d9b-87ac-0d6b03225e4a` |
-| zh-cn-to-tw | 最後才搬：目前用量大、不能停機，等其他都穩定再說 | — |
-| group-judge | 先不搬（本身用量大） | — |
-| boo-king-king | 獨立，不搬 | `local_a0fef359-fdf5-40a1-a007-129841f86d2f` |
+| 專案 | 決定 |
+|---|---|
+| all-mo-diary | 第一個，一開始就在 router-backend |
+| mama-fufood | 搬 |
+| mama-stocker | 搬（順便升版、拿掉 import 時的執行緒） |
+| fireless-war | 可以搬（負載極小，原本沒打算搬） |
+| zh-cn-to-tw | 最後才搬：目前用量大、不能停機，等其他都穩定再說 |
+| group-judge | 先不搬（本身用量大） |
+| boo-king-king | 獨立，不搬 |
 
 順序：all-mo-diary → mama-fufood、mama-stocker、fireless-war → 最後評估 zh-cn-to-tw。
 

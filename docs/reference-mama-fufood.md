@@ -1,8 +1,7 @@
 # 參考：mama-fufood 的開發經驗
 
-來源：2026-11-10，mama-fufood（媽媽記副食品，Flutter + Flask）的 session「新專案規格討論與技術問題」（`local_9cdcae8d-bcd0-4296-805b-50a24f766772`）整理提供。
-之後要問 mama-fufood 的事，改找 `local_192a6da1-a514-4ddd-8cfa-55097a52497b`；mama-stocker 找 `local_d52787ce-6eb5-4b1e-ba9d-6ec057a15cb9`。
-原始程式：`/Users/darkather/Codebase/mama-fufood`（mama-fufood-app、mama-fufood-backend、mama-fufood-web，各自的 README 有完整設計與架設 SOP）。
+來源：2026-11-10，由 mama-fufood（媽媽記副食品，Flutter + Flask）整理提供。
+原始程式：mama-fufood 專案（mama-fufood-app、mama-fufood-backend、mama-fufood-web，各自的 README 有完整設計與架設 SOP）。
 
 ---
 
