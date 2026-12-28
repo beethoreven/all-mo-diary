@@ -11,6 +11,7 @@
 | `all-mo-diary-app/` | [beethoreven/all-mo-diary-app](https://github.com/beethoreven/all-mo-diary-app) | Android APK，放在這個 repo 的 GitHub Release |
 | `all-mo-diary-web/` | [all-mo-diary/all-mo-diary-web](https://github.com/all-mo-diary/all-mo-diary-web) | 網站與管理後台，GitHub Pages |
 | `router-backend/` | [beethoreven/router-backend](https://github.com/beethoreven/router-backend) | 好幾個 App 共用的後端（Render），全心日記的 API 在 `/all-mo-diary` |
+| `all-mo-diary-playwright/` | [beethoreven/all-mo-diary-playwright](https://github.com/beethoreven/all-mo-diary-playwright) | 不部署；網站、管理後台與後端 API 的端對端測試，只在本機執行 |
 
 ### 工具
 
@@ -78,6 +79,7 @@ all-mo-diary (全心日記) is a one-entry-a-day diary app for Android. This rep
 | `all-mo-diary-app/` | [beethoreven/all-mo-diary-app](https://github.com/beethoreven/all-mo-diary-app) | Android APK, on that repo's GitHub Releases |
 | `all-mo-diary-web/` | [all-mo-diary/all-mo-diary-web](https://github.com/all-mo-diary/all-mo-diary-web) | Website and admin console, GitHub Pages |
 | `router-backend/` | [beethoreven/router-backend](https://github.com/beethoreven/router-backend) | Backend shared by several apps (Render); the all-mo-diary API is under `/all-mo-diary` |
+| `all-mo-diary-playwright/` | [beethoreven/all-mo-diary-playwright](https://github.com/beethoreven/all-mo-diary-playwright) | Not deployed; end-to-end tests for the website, admin console and API, run locally |
 
 ### Tools
 

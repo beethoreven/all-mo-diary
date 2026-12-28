@@ -7,3 +7,6 @@
 [submodule "router-backend"]
 	path = router-backend
 	url = https://github.com/beethoreven/router-backend.git
+[submodule "all-mo-diary-playwright"]
+	path = all-mo-diary-playwright
+	url = https://github.com/beethoreven/all-mo-diary-playwright.git
