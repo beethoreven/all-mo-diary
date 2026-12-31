@@ -129,7 +129,7 @@
 - **圖示**：用 Flutter 內建的 Material Icons（Apache 2.0 授權，可自由使用，樣式與 Word 類似：format_bold、format_italic、format_underlined、strikethrough_s、format_color_fill、format_color_text、format_size、font_download、image、videocam、format_clear）。Word 本身的圖示屬於 Microsoft，不直接拿來用。
 
 ### 6.2 圖片
-- 從手機相簿選。
+- 從手機相簿選，一次最多 10 張，照選的順序放在游標的位置。兩張以上時顯示進度。有的 Android 版本的選擇器不會擋住第 11 張，多選的不加入並說明。其中一張失敗時，其他的照樣加入，並說明有幾張沒有加入。
 - 不管原檔多大，都先壓縮：**高度 = 畫面高度的 1/3**，寬度依原比例；若這樣寬度超過螢幕，改成**寬度 = 螢幕寬**，高度依比例縮小。存的就是壓縮後的檔案。
 - 一篇日記的圖片數量不限。
 - 點圖片可以放大檢視，放大的也是壓縮後的那張。
